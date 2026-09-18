@@ -188,7 +188,6 @@ Actively solving on **LeetCode** — real progress, tracked live on my profile r
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-chandankumaryadav15-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chandankumaryadav15)
 [![LeetCode](https://img.shields.io/badge/LeetCode-2428cs1813-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/2428cs1813/)
 [![X](https://img.shields.io/badge/X-Chandan__yad__-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Chandan_yad_)
-[![Instagram](https://img.shields.io/badge/Instagram-chandan.yad__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/chandan.yad_/)
 [![Email](https://img.shields.io/badge/Email-chandan79700%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:chandan79700@gmail.com)
 
 </div>
