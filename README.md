@@ -79,59 +79,55 @@ I'm not claiming mastery — I'm claiming momentum.
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 [HeartDisease_DA](https://github.com/Chandan-yad/HeartDisease_DA)
-Data analysis project working with a heart disease dataset — cleaning, exploring, and drawing insights from health data in Python.
+### 🏆 [TATHYA](https://github.com/AYUSHDUBEY24/TATHYA--sih26-)
+Our Smart India Hackathon 2026 project (team repo). Selected at department and institute level, and **won Innotech 2026**.
 
 `Python`
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ [Demo-devops](https://github.com/Chandan-yad/Demo-devops)
-A hands-on DevOps demo repository used to practice core automation and workflow concepts.
+### ↩️ [hostundo](https://github.com/Chandan-yad/hostundo)
+`git diff` and undo for a whole Linux server: see and roll back what an AI agent changed (services, containers, mounts, packages, `/etc`).
 
-`HTML`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔁 [CICD1](https://github.com/Chandan-yad/CICD1)
-A practice repository for building and understanding CI/CD pipelines with GitHub Actions.
-
-`JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 [Web-tech](https://github.com/Chandan-yad/Web-tech)
-Exploration of web development fundamentals and concepts.
-
-`Dart`
+`Go` `Linux`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💼 [Portfolio](https://github.com/Chandan-yad/Portfolio)
-My personal portfolio site — the front door for my projects and profile.
+### 🎓 [ai-university-assistant](https://github.com/Chandan-yad/ai-university-assistant)
+RAG study assistant for AKTU B.Tech students: cited answers from notes, past-paper topics, AI-graded practice.
 
-`HTML`
+`FastAPI` `Next.js` `PostgreSQL + pgvector` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-<br/>
+### 🪜 [hintladder](https://github.com/Chandan-yad/hintladder)
+Chrome extension: 4-level LeetCode hints with a no-spoiler guard and a weak-topic tracker.
 
-<div align="center">
-More projects on the way — <a href="https://github.com/Chandan-yad?tab=repositories">see all repositories →</a>
-</div>
+`JavaScript` `Gemini API`
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+<a href="https://github.com/Chandan-yad?tab=repositories">See all repositories →</a>
+</div>
+
+<br/>
+
+## 🌍 Open Source
+
+| Project | Contribution | Status |
+|---|---|---|
+| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | [#30](https://github.com/HarshDubey23/SELLABLE/pull/30) Answer a non-object JSON line on stdio with -32600 instead of exiting | ✅ Merged |
+| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | [#31](https://github.com/HarshDubey23/SELLABLE/pull/31) Refuse to sign a mission that can never buy anything | ✅ Merged |
+| [NAMAN-VERMA-02/clipmind](https://github.com/NAMAN-VERMA-02/clipmind) | [#23](https://github.com/NAMAN-VERMA-02/clipmind/pull/23) Aadhaar detector: skip 12-digit slices of longer numbers and UUIDs | ✅ Merged |
+| [kubeflow/sdk](https://github.com/kubeflow/sdk) | [#1061](https://github.com/kubeflow/sdk/issues/1061) Run unit tests on Python 3.12–3.14 in CI | 💬 Issue, in discussion |
 
 <br/>
 
