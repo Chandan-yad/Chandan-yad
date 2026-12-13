@@ -13,18 +13,8 @@
 <a href="https://leetcode.com/u/2428cs1813/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="https://x.com/Chandan_yad_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <a href="mailto:chandan79700@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</div>
-
-<br/>
-
-## 🧭 Currently Building / Exploring
-
-<div align="center">
-
-| 🤖 AI / ML | ⚙️ DevOps & CI/CD | 🌐 Full-Stack Dev | 🧠 Problem Solving |
-|:---:|:---:|:---:|:---:|
-| Learning core ML workflows & data analysis | Practicing CI/CD pipelines & automation | Building end-to-end web projects | Sharpening DSA on LeetCode |
+<a href="https://chandan-yad.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://chandan-yad.github.io/Portfolio/Chandan_Kumar_Yadav_Resume.pdf"><img src="https://img.shields.io/badge/Resume-4B5563?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
 
 </div>
 
@@ -32,9 +22,13 @@
 
 ## 👋 About Me
 
-I'm a student developer who learns best by shipping — small pipelines, small models, small full-stack apps, repeated until they aren't small anymore. Right now my focus is split across three things that genuinely interest me: teaching machines to find patterns in data, teaching infrastructure to deploy itself, and building interfaces that connect the two. I spend my problem-solving time on LeetCode, my build time in Python and the web stack, and the rest figuring out how DevOps ties it all together.
+I'm a CS student at KIET (batch of 2028). I like building tools that fix a real problem and then testing them properly: CI on every push, tests for the edge cases, honest READMEs about what doesn't work yet.
 
-I'm not claiming mastery — I'm claiming momentum.
+Right now I'm:
+
+- building **[hostundo](https://github.com/Chandan-yad/hostundo)**, a Go CLI that shows and undoes what an AI agent changed on a Linux server
+- contributing to GSoC organisations (Kubeflow, AboutCode, Kiwix, Mesa) on the way to **GSoC 2027**
+- solving DSA in C++ on [LeetCode](https://leetcode.com/u/2428cs1813/)
 
 <br/>
 
@@ -44,30 +38,27 @@ I'm not claiming mastery — I'm claiming momentum.
 
 **Languages**
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Development**
+**Backend, Web & AI**
 
-![Full-Stack](https://img.shields.io/badge/Full--Stack_Development-0EA5E9?style=for-the-badge&logo=htmx&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_+_pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_/_LLM_APIs-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
 
-**AI / Data & Analytics**
+**DevOps & Cloud**
 
-![AI/ML](https://img.shields.io/badge/AI%2FML-FF6F00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-**DevOps & Tools**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![DevOps](https://img.shields.io/badge/DevOps-4B5563?style=for-the-badge&logo=linux&logoColor=white)
-
-**Databases**
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![NoSQL](https://img.shields.io/badge/NoSQL-13AA52?style=for-the-badge&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_(Cloud_Practitioner)-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
@@ -122,22 +113,25 @@ Chrome extension: 4-level LeetCode hints with a no-spoiler guard and a weak-topi
 
 ## 🌍 Open Source
 
-| Project | Contribution | Status |
-|---|---|---|
-| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | [#30](https://github.com/HarshDubey23/SELLABLE/pull/30) Answer a non-object JSON line on stdio with -32600 instead of exiting | ✅ Merged |
-| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | [#31](https://github.com/HarshDubey23/SELLABLE/pull/31) Refuse to sign a mission that can never buy anything | ✅ Merged |
-| [NAMAN-VERMA-02/clipmind](https://github.com/NAMAN-VERMA-02/clipmind) | [#23](https://github.com/NAMAN-VERMA-02/clipmind/pull/23) Aadhaar detector: skip 12-digit slices of longer numbers and UUIDs | ✅ Merged |
-| [kubeflow/sdk](https://github.com/kubeflow/sdk) | [#1061](https://github.com/kubeflow/sdk/issues/1061) Run unit tests on Python 3.12–3.14 in CI | 💬 Issue, in discussion |
+**Merged**
 
-<br/>
+| Project | Pull request |
+|---|---|
+| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | [#30](https://github.com/HarshDubey23/SELLABLE/pull/30) Answer a non-object JSON line on stdio with -32600 instead of exiting |
+| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | [#31](https://github.com/HarshDubey23/SELLABLE/pull/31) Refuse to sign a mission that can never buy anything |
+| [NAMAN-VERMA-02/clipmind](https://github.com/NAMAN-VERMA-02/clipmind) | [#23](https://github.com/NAMAN-VERMA-02/clipmind/pull/23) Aadhaar detector: skip 12-digit slices of longer numbers and UUIDs |
 
-## 🎯 Engineering Focus
+**Open PRs and bug reports**
 
-**🤖 AI / Machine Learning** — Working through data analysis and core ML concepts, using real datasets to understand how models actually learn instead of just reading theory.
-
-**⚙️ DevOps & Automation** — Practicing CI/CD pipelines and GitHub Actions so that "it works on my machine" turns into "it works, automatically, every time."
-
-**🌐 Full-Stack Development** — Building complete projects front-to-back to understand how the pieces of a real application fit together.
+| Project | Contribution |
+|---|---|
+| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | PR [#46](https://github.com/HarshDubey23/SELLABLE/pull/46) Reserve budget for unused approvals in `propose_purchase` |
+| [kubeflow/sdk](https://github.com/kubeflow/sdk) | [#1061](https://github.com/kubeflow/sdk/issues/1061) Run unit tests on Python 3.12, 3.13 and 3.14 in CI |
+| [aboutcode-org/scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit) | [#5630](https://github.com/aboutcode-org/scancode-toolkit/issues/5630) Real CRX3 Chrome extensions are not detected |
+| [aboutcode-org/python-inspector](https://github.com/aboutcode-org/python-inspector) | [#287](https://github.com/aboutcode-org/python-inspector/issues/287) Crash on Python 3.12+ without setuptools |
+| [openzim/python-scraperlib](https://github.com/openzim/python-scraperlib) | [#443](https://github.com/openzim/python-scraperlib/issues/443) Encoded `?` in a path collides with a real query string |
+| [mesa/mesa](https://github.com/mesa/mesa) | [#4572](https://github.com/mesa/mesa/issues/4572) `HexGrid.find_nearest_cell` doesn't raise outside a non-torus grid |
+| [NAMAN-VERMA-02/clipmind](https://github.com/NAMAN-VERMA-02/clipmind) | [#24](https://github.com/NAMAN-VERMA-02/clipmind/issues/24) Make the filter eval reproducible across Python versions |
 
 <br/>
 
@@ -156,7 +150,6 @@ Chrome extension: 4-level LeetCode hints with a no-spoiler guard and a weak-topi
 
 <img src="https://raw.githubusercontent.com/Chandan-yad/Chandan-yad/output/github-contribution-grid-snake-dark.svg" alt="contribution snake animation" width="100%"/>
 
-<sub>👆 Contribution snake — updates automatically once the workflow below is set up in a repo named <code>Chandan-yad/Chandan-yad</code>.</sub>
 
 </div>
 
@@ -166,7 +159,7 @@ Chrome extension: 4-level LeetCode hints with a no-spoiler guard and a weak-topi
 
 <div align="center">
 
-Actively solving on **LeetCode** — real progress, tracked live on my profile rather than pasted here as a number that goes stale.
+Solving DSA problems in C++ on **LeetCode**. My live progress is on the profile.
 
 <a href="https://leetcode.com/u/2428cs1813/">
 <img src="https://img.shields.io/badge/View_Live_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
