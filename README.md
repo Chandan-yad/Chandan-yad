@@ -113,14 +113,6 @@ Chrome extension: 4-level LeetCode hints with a no-spoiler guard and a weak-topi
 
 ## 🌍 Open Source
 
-**Merged**
-
-| Project | Pull request |
-|---|---|
-| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | [#30](https://github.com/HarshDubey23/SELLABLE/pull/30) Answer a non-object JSON line on stdio with -32600 instead of exiting |
-| [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE) | [#31](https://github.com/HarshDubey23/SELLABLE/pull/31) Refuse to sign a mission that can never buy anything |
-| [NAMAN-VERMA-02/clipmind](https://github.com/NAMAN-VERMA-02/clipmind) | [#23](https://github.com/NAMAN-VERMA-02/clipmind/pull/23) Aadhaar detector: skip 12-digit slices of longer numbers and UUIDs |
-
 **Open PRs and bug reports**
 
 | Project | Contribution |
